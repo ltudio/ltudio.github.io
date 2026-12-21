@@ -1,0 +1,2 @@
+# Paste the single seller line from AdMob here, or run scripts/configure.py --admob-pub-id with your publisher ID.
+# google.com, <ADMOB_PUBLISHER_ID>, DIRECT, f08c47fec0942fa0
